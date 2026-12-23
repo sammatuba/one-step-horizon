@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it."
+title: "The One-Step Horizon: AI Agents Check the Work They Are Handed, Not the Work Behind It"
+authors:
+  - family-names: Matuba
+    given-names: Jan Samuel
+    alias: Sam Matuba
+    website: "https://sammatuba.com"
+date-released: 2026-11-09
+url: "https://github.com/sammatuba/one-step-horizon"
+license: MIT
