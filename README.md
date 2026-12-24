@@ -77,3 +77,9 @@ PYTHONPATH=src .venv/bin/python scripts/summarize_live.py <log_dir> <out_prefix>
   before this entry. Appendix B of the report gives the details.
 
 License: MIT.
+
+## Citation
+
+Please use [CITATION.cff](CITATION.cff) to cite this study. The project keeps its [MIT
+license](LICENSE), including the contributors’ copyright notice. This citation request adds
+no conditions to the existing licenses.
